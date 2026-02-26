@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Monogame/Monogame.Android/Monogame.Android.csproj" />
+  <Project Path="Monogame/Monogame.Core/Monogame.Core.csproj" />
+  <Project Path="Monogame/Monogame.DesktopGL/Monogame.DesktopGL.csproj" />
+  <Project Path="Monogame/Monogame.iOS/Monogame.iOS.csproj" />
+  <Project Path="Monogame/Monogame.WindowsDX/Monogame.WindowsDX.csproj" />
+</Solution>
